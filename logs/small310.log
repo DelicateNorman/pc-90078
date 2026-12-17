@@ -1,0 +1,7 @@
+k=0 sets=1 consistent=1 tested=1 trivial=1 logical=0 best=10000 time=2.40949e-05
+k=1 sets=1 consistent=0 tested=0 trivial=0 logical=0 best=10000 time=2.85602e-06
+k=2 sets=155 consistent=5 tested=0 trivial=0 logical=0 best=10000 time=3.30596e-06
+k=3 sets=15913 consistent=500 tested=0 trivial=0 logical=0 best=10000 time=0.00304715
+k=4 sets=1223351 consistent=38315 tested=2 trivial=2 logical=0 best=10000 time=0.00042843
+k=5 sets=74991572 consistent=2342973 tested=0 trivial=0 logical=0 best=10000 time=0.0200489
+k=6 sets=3818334456 consistent=119319963 tested=90 trivial=89 logical=0 best=10000 time=1.21059
